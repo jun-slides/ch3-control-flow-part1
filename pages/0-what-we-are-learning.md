@@ -1,0 +1,10 @@
+---
+layout: quote
+---
+
+# What we are learning
+
+- Write `if` / `else` statements to make your program respond to different situations
+- Understand and Use Boolean values (`True` and `False`)
+- Use comparison operators (`==`, `!=`, `<`, `>`, `<=`, `>=`)
+- Handle multiple outcomes with `elif`
