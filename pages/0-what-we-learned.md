@@ -2,7 +2,9 @@
 layout: quote
 ---
 
-# We learned a lot in this lesson 👏
+# Topics leaned
+
+We learned a lot in this chapter 👏👏👏
 
 <v-clicks>
 

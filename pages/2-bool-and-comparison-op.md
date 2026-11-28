@@ -36,15 +36,19 @@ layout: quote
 
 Comparison operators are used to compare two values, they always evaluate to a boolean value
 
-| Operator | Meaning | Example |
-| --- | --- | --- |
-| `>` | greater than | `price > 100` |
-| `<` | less than | `age < 18` |
-| `>=` | greater than or equal | `temp >= 30` |
-| `<=` | less than or equal | `score <= 50` |
-| `==` | equals | `name == "Ali"` |
-| `!=` | not equals | `color != "red"` |
-
+<table>
+  <thead>
+    <tr v-click><th>Operator</th><th>Meaning</th><th>Example</th></tr>
+  </thead>
+  <tbody>
+    <tr v-click><td><code>&gt;</code></td><td>greater than</td><td><code>price &gt; 100</code></td></tr>
+    <tr v-click><td><code>&lt;</code></td><td>less than</td><td><code>age &lt; 18</code></td></tr>
+    <tr v-click><td><code>&gt;=</code></td><td>greater than or equal</td><td><code>temp &gt;= 30</code></td></tr>
+    <tr v-click><td><code>&lt;=</code></td><td>less than or equal</td><td><code>score &lt;= 50</code></td></tr>
+    <tr v-click><td><code>==</code></td><td>equals</td><td><code>name == "Ali"</code></td></tr>
+    <tr v-click><td><code>!=</code></td><td>not equals</td><td><code>color != "red"</code></td></tr>
+  </tbody>
+</table>
 
 ---
 layout: quote
