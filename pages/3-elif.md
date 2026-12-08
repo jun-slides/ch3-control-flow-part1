@@ -1,5 +1,6 @@
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # elif (Multiple Conditions)
@@ -21,6 +22,7 @@ Grading Criteria
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # elif (Multiple Conditions)
@@ -51,6 +53,7 @@ else:
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # How elif Works
@@ -66,6 +69,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Example: Grade A
@@ -188,6 +192,7 @@ The first condition was `True`, so Python stopped. The `elif` and `else` lines w
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Example: Grade C
@@ -370,6 +375,7 @@ Python kept checking until it found the first `True`, then stopped. The `elif sc
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Order Matters!
@@ -498,21 +504,11 @@ else:
 ```
 ````
 
-<v-click>
-
-A 95 earned an A, but `score >= 60` was `True` first, so Python stopped there. Every score of 60 or more gets a D!
-
-</v-click>
-
-<v-click>
-
-Ordering your `elif`s matters a lot. Python runs your code from top to bottom and stops as soon as one test passes, so your checks must be in the correct order.
-
-</v-click>
 
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Exercise: Weather Message
@@ -543,6 +539,7 @@ Write a program that asks for the temperature in °F and prints a message:
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Starting code
@@ -562,6 +559,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Solution

@@ -17,6 +17,7 @@ Rates password strength based on length.
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Instructions
@@ -34,6 +35,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Starting code
@@ -54,6 +56,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Solution
@@ -138,6 +141,7 @@ print(f"Strength: {strength}")
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Example: Medium password
@@ -322,15 +326,12 @@ print(f"Strength: {strength}")
 ```
 ````
 
-<v-click>
 
-The first condition was `False`, so Python moved on. The second was `True`, so `strength` became `"Medium"` and the `else` was never checked.
-
-</v-click>
 
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Example: Weak password
@@ -515,8 +516,3 @@ print(f"Strength: {strength}")
 ```
 ````
 
-<v-click>
-
-Every condition was `False`, so Python fell through to the `else`, which catches everything that didn't match.
-
-</v-click>

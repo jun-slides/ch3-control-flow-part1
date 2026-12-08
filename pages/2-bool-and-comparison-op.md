@@ -1,5 +1,6 @@
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # The boolean type
@@ -15,7 +16,7 @@ is_admin = True
 
 <v-click>
 
-You can use Boolean variables directly in `if` conditions — no comparison operator needed:
+You can use Boolean variables directly in `if` conditions
 
 </v-click>
 
@@ -52,6 +53,7 @@ Comparison operators are used to compare two values, they always evaluate to a b
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Comparison Operators

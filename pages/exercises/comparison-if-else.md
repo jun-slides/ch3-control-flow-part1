@@ -1,5 +1,6 @@
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Comparison Exercises
@@ -18,6 +19,7 @@ age != 30     # ?
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Comparison Exercises
@@ -30,10 +32,13 @@ name == "Python"   # ?
 name != "Java"     # ?
 ```
 
-[QUESTION] Why does `name == "python"` give a different result than `name == "Python"`?
+[QUESTION] Why does `name == "python"` give a different result than 
+<br>
+`name == "Python"`?
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Comparison Exercises
@@ -50,6 +55,7 @@ price <= 99.99      # ?
 
 ---
 layout: quote
+zoom: 1.1
 ---
 
 # Write the Comparison
@@ -73,6 +79,7 @@ Now write the rest:
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 
@@ -99,6 +106,7 @@ else:
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 

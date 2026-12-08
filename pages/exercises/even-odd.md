@@ -17,6 +17,7 @@ Asks for a number and displays whether it is even or odd
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Instructions
@@ -45,6 +46,7 @@ Even numbers can be divided by 2 with no remainder.
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Instructions: The Modulo Operator
@@ -75,6 +77,7 @@ The modulo (%) operator gives you the remainder after a division.
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Starting code
@@ -92,6 +95,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 
@@ -155,6 +159,7 @@ else:
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Example: an even number
@@ -270,6 +275,7 @@ else:
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Example: an odd number

@@ -17,6 +17,7 @@ Greets the user differently depending on the hour of the day.
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Instructions
@@ -34,6 +35,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Starting code
@@ -49,6 +51,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Solution
@@ -115,6 +118,7 @@ else:
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Example: Good afternoon
@@ -249,6 +253,7 @@ The first condition was `False`, so Python moved on. The second was `True`, so i
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Example: Good night

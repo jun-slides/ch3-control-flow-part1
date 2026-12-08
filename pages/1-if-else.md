@@ -1,5 +1,6 @@
 ---
 layout: quote
+zoom: 1.1
 ---
 
 # If/Else Statements
@@ -18,6 +19,7 @@ We constantly follow this pattern:
 
 ---
 layout: quote
+zoom: 1.1
 ---
 
 # Basic Examples
@@ -45,6 +47,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.1
 ---
 
 # Basic Examples
@@ -76,6 +79,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # If/Else Statements
@@ -108,6 +112,7 @@ else:
 
 ---
 layout: quote
+zoom: 1.4
 ---
 
 # Example: checking if student passed
@@ -182,6 +187,7 @@ else:
 
 ---
 layout: quote
+zoom: 1.4
 ---
 
 # Example: what if the student failed?
@@ -255,6 +261,7 @@ else:
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Else is optional
@@ -269,12 +276,17 @@ if score >= 60:
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 
 # if/else practice example 1
 
-Rollercoaster example: a person is allowed to ride a rollercoaster ride if their height is at least 120 centimeters
+Rollercoaster example: 
+<br>
+a person is allowed to ride a rollercoaster ride 
+<br>
+if their height is at least 120 centimeters
     
 
 <v-click>
@@ -293,6 +305,7 @@ else:
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Indentation is Critical!
@@ -312,6 +325,7 @@ Python uses indentation to know what code belongs inside the `if` or `else`.
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 

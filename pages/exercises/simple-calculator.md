@@ -17,6 +17,7 @@ Performs basic math based on user's choice of operation.
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Instructions
@@ -35,6 +36,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Starting code
@@ -241,6 +243,7 @@ Dividing by zero crashes the program with a `ZeroDivisionError`. Checking `num2 
 
 ---
 layout: quote
+zoom: 0.82
 ---
 
 # Watch Out: NameError
@@ -397,11 +400,6 @@ A variable created inside an `if` only exists **if that line actually runs**. No
 
 </v-click>
 
-<v-click>
-
-The fix: make sure every path sets the variable. The `else` branch does that here. Another option is to give `result` a starting value before the `if`.
-
-</v-click>
 
 
 ---
