@@ -183,11 +183,7 @@ else:
 ```
 ````
 
-<v-click>
 
-The first condition was `True`, so Python stopped. The `elif` and `else` lines were never checked.
-
-</v-click>
 
 
 ---
@@ -366,11 +362,7 @@ else:
 ```
 ````
 
-<v-click>
 
-Python kept checking until it found the first `True`, then stopped. The `elif score >= 60` and `else` were never checked.
-
-</v-click>
 
 
 ---
